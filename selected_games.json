@@ -404,5 +404,19 @@
     "cover_image": "https://img.gamepix.com/games/merge-dragons/cover/merge-dragons.png?w=320",
     "icon_image": "https://img.gamepix.com/games/merge-dragons/icon/merge-dragons.png?w=105",
     "embed_url": "https://play.gamepix.com/merge-dragons/embed?sid=1"
+  },
+  {
+    "id": "CIT64",
+    "name": "Hidden Among Thieves",
+    "slug": "hidden-among-thieves",
+    "description": "Navigate a world of stealth and strategy in Hidden Among Thieves. Choose your path wisely as you gather loot, with every choice shaping your fate. Explore hidden chambers, outsmart rivals, and unveil secrets to reign supreme in this thrilling arcade adventure.",
+    "category": "retro",
+    "orientation": "portrait",
+    "rating": 0.32432432,
+    "width": 600,
+    "height": 800,
+    "cover_image": "https://img.gamepix.com/games/hidden-among-thieves/cover/hidden-among-thieves.png?w=320",
+    "icon_image": "https://img.gamepix.com/games/hidden-among-thieves/icon/hidden-among-thieves.png?w=105",
+    "embed_url": "https://play.gamepix.com/hidden-among-thieves/embed?sid=1"
   }
 ]
