@@ -130,6 +130,49 @@
     <priority>0.7</priority>
   </url>
   
+  <!-- New Blog Articles 2024 -->
+  <url>
+    <loc>https://kontextlora.shop/blog/future-of-web-based-gaming-2024.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.shop/blog/competitive-gaming-esports-rise.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.shop/blog/gaming-security-online-safety-guide.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.shop/blog/accessibility-in-gaming-inclusive-design.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.shop/blog/history-of-arcade-games-evolution.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://kontextlora.shop/blog/game-design-principles-engaging-gameplay.html</loc>
+    <lastmod>2024-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
   <!-- Game Pages -->
   <url>
     <loc>https://kontextlora.shop/games/space-invaders-2d-game.html</loc>
